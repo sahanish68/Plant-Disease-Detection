@@ -1,0 +1,127 @@
+@import url(
+    'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap'
+    );
+
+:root{
+    font-family:'DM Sans',sans-serif;
+    color:#203328;
+    background:#f5f8f2;
+    font-synthesis:none;
+    text-rendering:optimizeLegibility
+}
+*{
+    box-sizing:border-box
+}
+body{
+    margin:0
+}
+.page{
+    max-width:1120px;
+    margin:auto;
+    padding:0 34px
+}
+.nav{
+    height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid #e0e8dc
+}
+.brand{
+    font-weight:700;
+    font-size:21px;
+    letter-spacing:-.7px
+}
+.brand-icon{
+    color:#5b8b51;
+    font-size:25px;
+    margin-right:8px
+}
+.nav-note{
+    font-size:12px;
+    color:#788679
+}
+.hero{
+    padding:72px 0 42px;
+    text-align:center
+}
+.eyebrow{
+    font-size:10px;
+    letter-spacing:2.5px;
+    color:#64845c;
+    font-weight:700
+}
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(44px,7vw,72px);
+    line-height:1.04;
+    letter-spacing:-2px;
+    margin:18px 0;
+    color:#203b2b
+}
+.hero h1 em{
+    color:#6d9860
+}
+.intro{
+    color:#718071;
+    font-size:15px
+}
+.workspace{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:22px;margin:18px 0 70px
+}
+.upload-card,.result-card{
+    background:#fff;
+    border:1px solid #e5ece1;
+    border-radius:18px;
+    padding:25px;
+    min-height:390px;
+    box-shadow:0 10px 35px #28452a08
+}
+.section-heading{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:22px
+}
+.section-heading span{
+    font-size:11px;
+    color:#81a079;
+    font-weight:700
+}
+.section-heading h2{
+    font-size:16px;
+    margin:0
+}
+.dropzone{
+    height:245px;
+    border:1.5px dashed #c9d9c4;
+    border-radius:13px;
+    background:#f9fbf7;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;cursor:pointer
+}
+.dropzone input{
+    display:none
+}
+.placeholder{
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:9px;color:#4a6148
+}
+.upload-icon{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#eaf2e5;
+    color:#62875a;
+    display:grid;
+    place-items:center;
+    font-size:24px
+}
+.placeholder small{font-size:11px;color:#899789}.preview{width:100%;height:100%;object-fit:contain}.analyze{width:100%;border:0;border-radius:9px;background:#416c3d;color:white;padding:14px;margin-top:15px;font:600 13px 'DM Sans';cursor:pointer}.analyze:disabled{opacity:.45;cursor:not-allowed}.empty{height:290px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;color:#718071}.empty-mark{font-size:38px;color:#9dbb91;margin-bottom:10px}.empty strong{font-size:14px;color:#3b503d}.empty p{font-size:12px;max-width:230px;line-height:1.6}.result-label{font-size:9px;letter-spacing:1.8px;color:#82917f;font-weight:700;margin-top:8px}.prediction{font-family:'Playfair Display',serif;font-size:27px;margin:10px 0 15px;color:#2e4a32}.confidence{display:flex;align-items:baseline;gap:9px}.confidence strong{font-size:25px;color:#56834d}.confidence span{font-size:11px;color:#899489}.meter{height:6px;background:#edf2e9;border-radius:9px;margin:10px 0 22px;overflow:hidden}.meter div{height:100%;background:#77a66b;border-radius:9px}.top-label{margin-bottom:10px}.top-list{list-style:none;padding:0;margin:0}.top-list li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #eff2ed;font-size:11px;color:#536453}.top-list b{white-space:nowrap;color:#426d3e}.disclaimer{font-size:10px;line-height:1.5;color:#9a7b42;background:#fbf7ed;padding:10px;border-radius:8px;margin-top:16px}.error{color:#b33b35;font-size:12px}footer{border-top:1px solid #e0e8dc;padding:20px 0 28px;color:#849084;font-size:11px;display:flex;justify-content:space-between;gap:15px}footer span{color:#9b875d}@media(max-width:760px){.page{padding:0 18px}.hero{padding:52px 0 30px}.workspace{grid-template-columns:1fr;margin-bottom:40px}.upload-card,.result-card{min-height:unset}.nav-note{font-size:10px}footer{flex-direction:column}}
